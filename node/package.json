@@ -1,0 +1,1 @@
+{"description":"Near-certain prediction-market basket bot for predicted.gg (make.fun predicted-predictions-week-01)","engines":{"node":">=22"},"name":"harborlight-odds","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","dry-run":"DRY_RUN=1 node bot.mjs"},"type":"module","version":"1.0.0"}

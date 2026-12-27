@@ -1,0 +1,5 @@
+# Local secrets and bot state never enter the repository.
+private/
+*.key
+.env
+bot-state.json
